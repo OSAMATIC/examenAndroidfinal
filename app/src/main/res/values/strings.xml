@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">examen</string>
+    <string name="totes">Totes</string>
+    <string name="feina">Feina</string>
+    <string name="fam_lia">Família</string>
+    <string name="home">home\n</string>
+    <string name="wifi">wifi\n</string>
+    <string name="send">send\n</string>
 </resources>

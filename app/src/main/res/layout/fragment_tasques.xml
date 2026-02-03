@@ -1,6 +1,68 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-             android:layout_width="match_parent"
-             android:layout_height="match_parent">
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+    <com.google.android.material.appbar.MaterialToolbar
+    android_layout_width="match_parent"
+    android:background="?attr/colorPrimary"
+    android:elevation="4dp"
+    app:title="Les meves tasques"
+    app:titleTextColor="@android:color/white"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_height="match_parent"
+    android:layout_width="wrap_content"/>
+
+    <com.google.android.material.chip.ChipGroup
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:checkedChip="@id/chipTotes"
+        app:singleSelection="true"
+        tools:layout_editor_absoluteX=""
+        tools:layout_editor_absoluteY="0dp">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipTotes"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/totes" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipFeina"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feina" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipFamilia"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/fam_lia" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipPersonal"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Personal" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:clipToPadding="false"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+
+            />
+
+    </com.google.android.material.chip.ChipGroup>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
